@@ -94,15 +94,10 @@ h2{
 [lang="ko"] h2{font-size:.9rem;letter-spacing:.06em}
 p{max-width:none}
 
-/* Highlights */
-.highlights{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.highlights li{
-  background:var(--tint);
-  border-left:3px solid var(--accent);
-  border-radius:0 var(--radius) var(--radius) 0;
-  padding:.7rem .9rem;font-size:.95rem;line-height:1.5;
-}
-.highlights b{font-weight:700}
+/* About */
+.about p + p{margin-top:.75rem}
+.about .areas{color:var(--muted);font-size:.95rem}
+.about .areas b{color:var(--fg)}
 
 /* Label / value rows (expertise, skills) */
 .kv{display:grid;grid-template-columns:230px 1fr;gap:.55rem 1.5rem}
@@ -117,12 +112,7 @@ p{max-width:none}
 .loc,.dates{color:var(--muted);font-size:.9rem;white-space:nowrap}
 .title{font-weight:600}
 .ctx{margin:.45rem 0 .2rem;color:var(--muted);font-size:.95rem}
-.job h4{
-  margin:.9rem 0 .35rem;
-  font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
-}
 .job ul{list-style:none;margin-top:.5rem}
-.job h4 + ul{margin-top:0}
 .job li{position:relative;padding-left:1.1rem;margin-bottom:.5rem}
 .job li::before{
   content:"";position:absolute;left:.1rem;top:.68em;
@@ -150,7 +140,6 @@ footer{
   main{margin-top:0;padding:0}
   .resume{border:0;border-radius:0;padding:28px 18px 32px}
   .head h1{font-size:1.9rem}
-  .highlights{grid-template-columns:1fr}
   .kv{grid-template-columns:1fr;gap:0}
   .kv dd{margin-bottom:.7rem}
   .cols{grid-template-columns:1fr}
@@ -173,19 +162,18 @@ footer{
   .contact{margin-top:4pt;font-size:8.5pt}
   .resume section,.cols section{margin-top:8pt}
   h2,[lang="ko"] h2{font-size:8pt;margin-bottom:4pt;padding-bottom:2pt;break-after:avoid}
-  .highlights{gap:5pt}
-  .highlights li{padding:3.5pt 7pt;font-size:8.5pt;line-height:1.36;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .about p + p{margin-top:3.5pt}
+  .about .areas{font-size:8.5pt}
   .kv{grid-template-columns:150pt 1fr;gap:1.5pt 12pt}
   .job{margin-top:7pt}
   .job h3{font-size:10pt}
   .loc,.dates,.ctx,.edu span{font-size:8.5pt}
   .ctx{margin:1.5pt 0 0}
-  .job h4{font-size:7.4pt;margin:4pt 0 1.5pt}
   .job ul{margin-top:2.5pt}
   .job li{margin-bottom:1.5pt;padding-left:9pt}
   .job li::before{width:3pt;height:3pt;top:.52em}
   .edu li{margin-bottom:1pt}
-  .row,.ctx,.job h4{break-after:avoid}
-  .job li,.highlights li,.edu li,.ctx,.note{break-inside:avoid}
+  .row,.ctx{break-after:avoid}
+  .job li,.edu li,.ctx,.note{break-inside:avoid}
   a{color:inherit}
 }
