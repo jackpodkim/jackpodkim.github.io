@@ -4,7 +4,7 @@
 (function () {
   var KEY = 'resume-lang';
   var TITLES = {
-    en: 'Jack Jiyong Kim | Lead Data Scientist & AI Engineer',
+    en: 'Jack Jiyong Kim | Lead Data Scientist',
     ko: '김지용 | Lead Data Scientist'
   };
 
